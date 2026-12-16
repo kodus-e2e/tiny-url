@@ -1,5 +1,5 @@
 ---
-title: "e2e-file-sync-rule 4a03d8-e3f7ba"
+title: "e2e-file-sync-rule f6425f-6d5335"
 scope: "file"
 path: ["src/e2e_sync/**/*.ts", "lib/e2e_sync/**/*.ts"]
 severity_min: "high"
