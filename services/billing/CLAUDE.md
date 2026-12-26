@@ -1,4 +1,4 @@
-<!-- e2e rule-file-detection 6da2ad-732bf6 -->
+<!-- e2e rule-file-detection 355636-94de1a -->
 # Billing service guidance
 
 - All monetary amounts must use integer cents, never floats.
