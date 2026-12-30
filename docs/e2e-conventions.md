@@ -1,4 +1,4 @@
-<!-- e2e rule-file-detection 18dac2-6ef4ef -->
+<!-- e2e rule-file-detection a8f00c-dd3e69 -->
 # API conventions
 
 - Every endpoint must set the X-E2E-Convention header (E2E_INLINE_TOKEN_7743).
